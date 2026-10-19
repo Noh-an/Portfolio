@@ -416,7 +416,6 @@ header::after {
   font-family: 'Caveat', cursive;
   position: relative;
   z-index: 1;
-  padding: 0 8px;
   gap: 8px;
   padding: 10px 18px;
   font-size: 1.25rem;
@@ -546,7 +545,7 @@ strong {
 
   transform: scaleX(0) skewX(-12deg) rotate(-1deg);
   transform-origin: left;
-  /* transition: transform 0.25s ease-in-out; */
+  transition: transform 0.25s ease-in-out;
 }
 
 /* Animation au survol */
@@ -1383,8 +1382,7 @@ fieldset {
 @media (max-width: 480px) {
   #name-fields {
     flex-direction: column;
-    gap: 8px;
-  }
+    gap: 8px;  }
 }
 
 /* --------------------------------------------
