@@ -188,7 +188,7 @@ header::after {
 
 /* ---- Logo — style signature à la main ---- */
 .logo {
-  font-family: 'Caveat', cursive;
+  font-family: var(--police-titres);
   font-size: 1.9rem;
   font-weight: 700;
   color: #1e1810;
@@ -216,7 +216,7 @@ header::after {
 }
 
 .main-nav a {
-  font-family: 'Caveat', cursive;
+  font-family: var(--police-titres);
   font-size: 1.5rem;
   font-weight: 700;
   color: #3a3020;
@@ -270,7 +270,7 @@ header::after {
   background: transparent;
   border: 2px solid #1e1810;
   border-radius: 4px;
-  font-family: 'Caveat', cursive;
+  font-family: var(--police-titres);
   font-size: 1.5rem;
   line-height: 1;
   padding: 2px 12px;
@@ -288,7 +288,7 @@ header::after {
 }
 
 .main-nav-mobile a {
-  font-family: 'Caveat', cursive;
+  font-family: var(--police-titres);
   font-size: 1.4rem;
   font-weight: 700;
   color: #3a3020;
